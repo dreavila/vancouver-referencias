@@ -21,10 +21,13 @@
 
 ## Recursos multimedia
 
+
+## Recursos multimedia
+
 <!-- media-start -->
 ### Audio de las lecciones
-<audio controls src="pista-01.mp3"></audio>
+<audio controls src="audio/pista-01.mp3"></audio>
 
-<audio controls src="pista-02.mp3"></audio>
+<audio controls src="audio/pista-02.mp3"></audio>
 
 <!-- media-end -->

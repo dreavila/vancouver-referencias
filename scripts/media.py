@@ -24,10 +24,10 @@ def seccion_media(modulo):
     lineas = ["\n## Recursos multimedia\n", MARCA_INICIO]
     if audios:
         lineas.append("### Audio de las lecciones")
-        lineas.extend(f'<audio controls src="{a.name}"></audio>\n' for a in audios)
+        lineas.extend(f'<audio controls src="audio/{a.name}"></audio>\n' for a in audios)
     if videos:
         lineas.append("### Video del modulo")
-        lineas.extend(f'<video controls width="100%" src="{v.name}"></video>\n' for v in videos)
+        lineas.extend(f'<video controls width="100%" src="video/{v.name}"></video>\n' for v in videos)
     lineas.append(MARCA_FIN)
     return "\n".join(lineas)
 
