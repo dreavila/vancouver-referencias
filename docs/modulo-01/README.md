@@ -15,3 +15,19 @@
 
 ## Siguiente módulo
 → Módulo 02 — Artículos de revista y libros
+
+## Recursos multimedia
+
+
+## Recursos multimedia
+
+<!-- media-start -->
+### Audio de las lecciones
+<audio controls src="pista-01.mp3"></audio>
+
+<audio controls src="pista-02.mp3"></audio>
+
+### Video del modulo
+<video controls width="100%" src="modulo-01.mp4"></video>
+
+<!-- media-end -->
