@@ -1,0 +1,27 @@
+curso:
+  slug: vancouver-referencias
+  titulo: "Referencias bibliográficas estilo Vancouver"
+  autor: "Dr. Carlos Hernández"
+  version: 1.0.0
+  idioma: es
+  fecha_creacion: 2026-12-02
+  duracion_horas: 12
+  audiencia: "Estudiantes, investigadores y profesionales de la salud que redactan manuscritos con citación Vancouver (ICMJE/NLM)"
+  prerequisitos:
+    - "Ninguno. Nociones básicas de redacción científica son recomendables"
+  objetivo_general: "Al finalizar, el participante podrá construir y verificar listas de referencias estilo Vancouver sin errores: citas numeradas correctas, puntuación canónica, abreviaturas NLM y uso de gestores bibliográficos."
+  niveles:
+    - id: 1
+      nombre: "Fundamentos"
+      modulos: [modulo-01, modulo-02]
+    - id: 2
+      nombre: "Aplicación"
+      modulos: [modulo-03, modulo-04, modulo-05]
+    - id: 3
+      nombre: "Proyecto"
+      modulos: [modulo-06]
+  evaluacion:
+    tipo: "quiz por módulo (≥80 %) + proyecto final"
+    aprobacion_porcentaje: 80
+  certificado: true
+  canales: [web, pdf, video, audio]

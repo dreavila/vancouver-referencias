@@ -1,0 +1,36 @@
+name: Mantenimiento (enlaces)
+on:
+  schedule:
+    - cron: "0 6 * * 1"   # lunes 06:00 UTC
+  workflow_dispatch:
+
+jobs:
+  check-enlaces:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Detectar enlaces rotos en Markdown
+        run: |
+          python - <<'PY'
+          import re, urllib.request, sys
+          from pathlib import Path
+          rotos = []
+          for p in Path(".").rglob("*.md"):
+              for m in re.finditer(r"\(https?://[^)\s]+\)", p.read_text(encoding="utf-8")):
+                  url = m.group(1)
+                  try:
+                      urllib.request.urlopen(url, timeout=10)
+                  except Exception:
+                      rotos.append(f"{p}: {url}")
+          if rotos:
+              (Path("rotos.txt")).write_text("\n".join(rotos), encoding="utf-8")
+              print("\n".join(rotos)); sys.exit("Enlaces rotos detectados")
+          PY
+      - name: Abrir issue si hay enlaces rotos
+        if: failure()
+        run: |
+          gh issue create --title "Enlaces rotos detectados"             --body "$(cat rotos.txt)" || true
+        env:
+          GH_TOKEN: ${{ github.token }}

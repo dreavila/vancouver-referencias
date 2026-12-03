@@ -1,0 +1,8 @@
+__pycache__/
+site/
+*.mp3
+*.mp4
+audio/
+video/
+slides/
+.hmtask-*

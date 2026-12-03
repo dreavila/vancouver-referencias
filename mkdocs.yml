@@ -1,0 +1,26 @@
+site_name: "Referencias estilo Vancouver"
+docs_dir: docs
+site_dir: site
+theme:
+  name: material
+  language: es
+  features: [navigation.sections, toc.integrate]
+markdown_extensions:
+  - meta
+  - toc:
+      permalink: true
+  - pymdownx.tasklist:
+      custom_checkbox: true
+nav:
+  - Inicio: README.md
+  - Roadmap: roadmap.md
+  - Nivel 1 · Fundamentos:
+      - "Módulo 1 — Vancouver y la anatomía de una referencia": modulo-01/README.md
+      - "Módulo 2 — Artículos de revista y libros": modulo-02/README.md
+  - Nivel 2 · Aplicación:
+      - "Módulo 3 — Citas en el texto y numeración": modulo-03/README.md
+      - "Módulo 4 — Fuentes especiales y electrónicas": modulo-04/README.md
+      - "Módulo 5 — Gestores y validación": modulo-05/README.md
+  - Nivel 3 · Proyecto:
+      - "Módulo 6 — Proyecto final": modulo-06/README.md
+  - Progreso: progreso.md
