@@ -10,4 +10,4 @@
   - [ ] Módulo 03 — Citas en el texto y numeración
   - [ ] Módulo 04 — Fuentes especiales y electrónicas
   - [ ] Módulo 05 — Gestores bibliográficos y validación
-- [ ] Proyecto final (módulo 06) ✅ certificado
+- [ ] Módulo 06 — Proyecto final (habilita el certificado) ✅
